@@ -1,0 +1,2 @@
+cd blood-bank-backend 
+node src/server.js
